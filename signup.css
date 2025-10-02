@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+  min-height: 100vh;
+}
+
+nav {
+  background: #4f46e5;
+  padding: 0.5rem 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #ffe066;
+}
+
+header {
+  text-align: center;
+  margin: 2rem 0 1.5rem 0;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #3730a3;
+  letter-spacing: 1px;
+}
+
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 60vh;
+}
+
+.signup-form {
+  background: #fff;
+  border-radius: 1.2rem;
+  box-shadow: 0 6px 32px rgba(79,70,229,0.10), 0 1.5px 6px rgba(0,0,0,0.04);
+  padding: 2.5rem 2.5rem 2rem 2.5rem;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.signup-form h2 {
+  text-align: center;
+  color: #4f46e5;
+  margin-bottom: 1rem;
+}
+
+.signup-form label {
+  font-weight: 500;
+  color: #3730a3;
+}
+
+.signup-form input {
+  padding: 0.7rem;
+  border: 1px solid #c7d2fe;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.signup-form input:focus {
+  border: 1.5px solid #4f46e5;
+  background: #f0f4ff;
+}
+
+.signup-form button {
+  background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.9rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.2s;
+}
+
+.signup-form button:hover {
+  background: linear-gradient(90deg, #4338ca 0%, #6366f1 100%);
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.98rem;
+}
+
+.login-link a {
+  color: #4f46e5;
+  text-decoration: underline;
+  font-weight: 500;
+}

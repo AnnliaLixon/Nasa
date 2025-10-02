@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dash.css">
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+  <div id="cursor-glow"></div>
+  <nav>
+    <ul>
+      <li><a href="form.html">Login</a></li>
+      <li><a href="dash.html">Home</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <header>
+    <h1>Contact</h1>
+  </header>
+  <div class="dashboard">
+    <div class="card">
+      <h2>Email</h2>
+      <p>your@email.com</p>
+    </div>
+    <div class="card">
+      <h2>Phone</h2>
+      <p>+1 234 567 890</p>
+    </div>
+    <div class="card">
+      <h2>Location</h2>
+      <p>Earth, Solar System</p>
+    </div>
+  </div>
+  <script>
+    // === STARFIELD WITH TWINKLE ===
+    const canvas = document.getElementById('starfield');
+    const ctx = canvas.getContext('2d');
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    let stars = [];
+    for (let i = 0; i < 100; i++) {
+      stars.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 1.5,
+        alpha: Math.random(),
+        fade: Math.random() * 0.02 + 0.005
+      });
+    }
+
+    function drawStars() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      for (let star of stars) {
+        ctx.beginPath();
+        ctx.fillStyle = `rgba(255,255,255,${star.alpha})`;
+        ctx.arc(star.x, star.y, star.r, 0, Math.PI * 2);
+        ctx.fill();
+
+        // twinkle effect by changing alpha
+        star.alpha += star.fade;
+        if (star.alpha <= 0 || star.alpha >= 1) {
+          star.fade = -star.fade;
+        }
+      }
+      requestAnimationFrame(drawStars);
+    }
+    drawStars();
+
+    // === CURSOR GLOW ===
+    const glow = document.getElementById('cursor-glow');
+    document.addEventListener('mousemove', (e) => {
+      glow.style.left = e.clientX + 'px';
+      glow.style.top = e.clientY + 'px';
+    });
+
+    window.addEventListener('resize', () => {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    });
+  </script>
+</body>
+</html>

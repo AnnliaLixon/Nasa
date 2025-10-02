@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="form.html">Login</a></li>
+      <li><a href="dash.html">Home</a></li>
+     
+      <li><a href="issues.html">Issues</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>📝 Create Your Account</h1>
+  </header>
+
+  <div class="signup-container">
+    <form class="signup-form" id="signupForm">
+      <h2>Sign Up</h2>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="submit">Sign Up</button>
+      <p class="login-link">Already have an account? <a href="form.html">Login</a></p>
+    </form>
+  </div>
+  <script>
+    document.getElementById('signupForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      // Simulate successful signup and redirect
+      window.location.href = 'dash.html';
+    });
+  </script>
+</body>
+</html>

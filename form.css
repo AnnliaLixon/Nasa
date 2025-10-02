@@ -1,0 +1,118 @@
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f0fdfa 0%, #c7d2fe 100%);
+    min-height: 100vh;
+  }
+
+  nav {
+    background: #0ea5e9;
+    padding: 0.5rem 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: color 0.2s;
+  }
+
+  nav a:hover {
+    color: #facc15;
+  }
+
+  header {
+    text-align: center;
+    margin: 2rem 0 1.5rem 0;
+  }
+
+  header h1 {
+    font-size: 2.3rem;
+    color: #0e7490;
+    letter-spacing: 1px;
+  }
+
+  .login-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 60vh;
+  }
+
+  .login-form {
+    background: #fff;
+    border-radius: 1.2rem;
+    box-shadow: 0 6px 32px rgba(14,165,233,0.10), 0 1.5px 6px rgba(0,0,0,0.04);
+    padding: 2.5rem 2.5rem 2rem 2.5rem;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+
+  .login-form h2 {
+    text-align: center;
+    color: #0ea5e9;
+    margin-bottom: 1rem;
+  }
+
+  .login-form label {
+    font-weight: 500;
+    color: #0e7490;
+  }
+
+  .login-form input {
+    padding: 0.7rem;
+    border: 1px solid #bae6fd;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.2s;
+  }
+
+  .login-form input:focus {
+    border: 1.5px solid #0ea5e9;
+    background: #f0fdfa;
+  }
+
+  .login-form button {
+    background: linear-gradient(90deg, #0ea5e9 0%, #38bdf8 100%);
+    color: #fff;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.9rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    transition: background 0.2s;
+  }
+
+  .login-form button:hover {
+    background: linear-gradient(90deg, #0369a1 0%, #0ea5e9 100%);
+  }
+
+  .signup-link {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.98rem;
+  }
+
+  .signup-link a {
+    color: #0ea5e9;
+    text-decoration: underline;
+    font-weight: 500;
+  }
+</style>

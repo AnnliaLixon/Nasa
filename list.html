@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Submission Form</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #e8f5e9 0%, #a5d6a7 100%);
+            font-family: 'IBM Plex Sans', 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            background: linear-gradient(120deg, #c8e6c9 60%, #a5d6a7 100%);
+            max-width: 420px;
+            margin: 50px auto;
+            border-radius: 18px 4px 18px 4px;
+            box-shadow: 0 4px 18px rgba(56, 142, 60, 0.13);
+            padding: 36px 36px 28px 36px;
+            border: 2.5px dashed #388e3c;
+            position: relative;
+            z-index: 1;
+        }
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: 10px;
+            bottom: 10px;
+            border-radius: 14px 2px 14px 2px;
+            background: linear-gradient(120deg, #f1f8e9 0%, #c8e6c9 100%);
+            opacity: 0.18;
+            z-index: -1;
+        }
+        h2 {
+            text-align: center;
+            color: #2e7d32;
+            margin-bottom: 24px;
+            font-family: 'IBM Plex Sans', 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(90deg, #388e3c 0%, #81c784 100%);
+            color: #fff;
+            border-radius: 10px;
+            padding: 0.5em 0;
+            box-shadow: 0 2px 8px rgba(56, 142, 60, 0.10);
+            font-size: 1.4em;
+        }
+        label {
+            display: block;
+            margin-bottom: 6px;
+            color: #2e7d32;
+            font-weight: 600;
+            background: #e8f5e9;
+            border-radius: 5px;
+            padding: 0.2rem 0.5rem;
+            border-left: 5px solid #388e3c;
+            border-right: 5px solid #81c784;
+            box-shadow: 0 1.5px 6px rgba(56, 142, 60, 0.10);
+            font-family: 'IBM Plex Sans', 'Segoe UI', Arial, sans-serif;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        input[type="text"], input[type="number"] {
+            width: 100%;
+            box-sizing: border-box;
+            display: block;
+            margin-bottom: 18px;
+            padding: 10px 10px;
+            border: 2.5px solid #388e3c;
+            border-radius: 8px;
+            font-size: 16px;
+            background: linear-gradient(90deg, #f1f8e9 60%, #c8e6c9 100%);
+            color: #2e7d32;
+            font-weight: 600;
+            transition: border 0.2s;
+            box-shadow: 0 4px 16px rgba(56, 142, 60, 0.13);
+            font-family: 'IBM Plex Sans', 'Segoe UI', Arial, sans-serif;
+        }
+        input[type="text"]:focus, input[type="number"]:focus {
+            border-color: #2e7d32;
+            outline: none;
+            background: linear-gradient(90deg, #a5d6a7 60%, #f1f8e9 100%);
+            box-shadow: 0 6px 24px rgba(56, 142, 60, 0.22);
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(90deg, #388e3c 0%, #81c784 100%);
+            color: #fff;
+            border: 2.5px solid #388e3c;
+            border-radius: 14px;
+            font-size: 1.15rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 6px 24px rgba(56, 142, 60, 0.22);
+            text-shadow: 0 2px 8px #81c784;
+            letter-spacing: 0.5px;
+            transition: background 0.2s, box-shadow 0.2s;
+            font-family: 'IBM Plex Sans', 'Segoe UI', Arial, sans-serif;
+        }
+        button:hover {
+            background: linear-gradient(90deg, #2e7d32 0%, #388e3c 100%);
+            border: 2.5px solid #2e7d32;
+            box-shadow: 0 8px 32px rgba(56, 142, 60, 0.28);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Submit a Book</h2>
+        <form action="/add" method="POST">
+            <label for="bookName">Book Name</label>
+            <input type="text" id="bookName" name="bookName" required>
+
+            <label for="author">author</label>
+            <input type="text" id="author" name="author" required>
+
+            <label for="count">count</label>
+            <input type="number" id="count" name="count" required>
+
+            <button type="submit">Submit</button>
+        </form>
+        <button onclick="window.location.href='homes.html'" style="margin-top:18px; background:linear-gradient(90deg,#81c784 0%,#388e3c 100%); color:#2e7d32; border:2.5px solid #388e3c; border-radius:14px; font-size:1.08em; font-weight:600; box-shadow:0 4px 16px rgba(56,142,60,0.13); padding:10px 0; width:100%; cursor:pointer; transition:background 0.2s,box-shadow 0.2s; font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif;">Back to Home</button>
+    </div>
+</body>
+</html>
